@@ -47,6 +47,10 @@ A curated collection of AI tools, websites, courses, books, and learning resourc
 - Trello
 - ClickUp
 
+🧪 Testing Tools
+
+- [Agent QA](https://github.com/vostride/agent-qa)
+
 About
 
 Created by Sharjeel Ahmad
