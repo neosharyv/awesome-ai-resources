@@ -24,6 +24,9 @@ A curated collection of AI tools, websites, courses, books, and learning resourc
 
 🎬 Video Tools
 
+- [ViralForge](https://github.com/fendouai/ViralForge) - Open-source local video structure analysis and editable project/variant exports.
+
+
 - CapCut
 - HeyGen
 - Synthesia
