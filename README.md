@@ -36,6 +36,9 @@ A curated collection of AI tools, websites, courses, books, and learning resourc
 
 📚 Learning Platforms
 
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Open-source recorded whiteboard lesson replay and model-comparison examples; new lessons require API keys.
+
+
 - Coursera
 - edX
 - Udemy
