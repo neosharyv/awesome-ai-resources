@@ -27,6 +27,7 @@ A curated collection of AI tools, websites, courses, books, and learning resourc
 - CapCut
 - HeyGen
 - Synthesia
+- [LobbyClip](https://www.lobbyclip.com/) - Two-photo hotel-lobby duo videos, with free layout previews and paid MP4 generation.
 
 🌐 Website Builders
 
